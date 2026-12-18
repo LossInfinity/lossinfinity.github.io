@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lossinfinity.seanyxie.com/sitemap.xml
