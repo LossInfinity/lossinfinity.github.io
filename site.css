@@ -14,10 +14,10 @@ nav{display:flex;gap:2.1rem;margin-left:auto}nav a,.join{font-size:.91rem}nav a{
 h1,h2,h3,p{margin:0}h1{margin:20px 0 14px;width:min(400px,48%)}h1 img{width:100%;height:auto;filter:drop-shadow(0 3px 9px #16111d88)}
 .hero p{max-width:29em;color:#eee9ef;font-size:1.04rem;line-height:1.95;text-shadow:0 1px 4px #13111c}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}.primary,.secondary{min-height:45px;display:inline-flex;gap:10px;align-items:center;justify-content:center;padding:9px 24px;border-radius:3px;font-weight:650;font-size:.95rem}.primary{background:var(--gold);color:#251e18}.primary:hover{background:#ffda9a}.actions .steam{background:linear-gradient(110deg,#16699c,#21437c);border:1px solid #72bbec;color:#fff;white-space:nowrap}
 .actions .steam:hover{background:linear-gradient(110deg,#197bb4,#265393);border-color:#ace2ff}
-@media(max-width:510px){
-  .hero .actions{width:100%;display:grid;grid-template-columns:auto auto}
+@media(max-width:720px){
+  .hero .actions{width:min(100%,440px);display:grid;grid-template-columns:repeat(2,1fr)}
   .hero .actions>a,.hero .actions>button{padding-inline:6px}
-  .actions .steam{grid-column:1/-1}
+  .hero .actions>*{gap:6px}
 }
 .secondary{border:1px solid #8a8491;background:#1a192366}.secondary:hover,.join:hover{border-color:var(--gold);color:#ffdbab}.play{width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid currentColor}
 h2{font-family:"STZhongsong","Songti SC","SimSun",Georgia,serif;font-size:clamp(1.9rem,3.3vw,3rem);font-weight:680;line-height:1.3;letter-spacing:.025em}
